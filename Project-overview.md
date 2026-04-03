@@ -1,5 +1,3 @@
-## Project overview
-
 Create documentation for Pickleball tournaments and livescore application
 
 ### Overall

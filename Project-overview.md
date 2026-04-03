@@ -1,13 +1,13 @@
-Create documentation for Pickleball tournaments and livescore application
+Documentation for Pickleball tournaments and livescore application
 
 ### Overall
 
-Authorization: use JWT or Laravel's own auth library ???
+Authorization: use Laravel's own auth library
 
 
 ### Frontend
 
-Application name: ?
+Application name: pb-frontend
 
 Frontend should based on vue 3.5 framework with JavaScript language. Application should use at least following libraries:
 

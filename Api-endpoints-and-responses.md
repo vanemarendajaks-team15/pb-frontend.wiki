@@ -6,7 +6,7 @@
 * "end_date": "2026-06-03 03:08:48",
 * "description": "Consequatur impedit blanditiis unde ut."
 
-### /api/v1/tournaments/{1}
+### /api/v1/tournaments/{id}
 * "id": 1,
 * "name": "inventore nostrum explicabo",
 * "location": "North Spencer",
@@ -19,7 +19,7 @@
 * "tournament_id": 1,
 * "name": "laudantium"
 
-### /api/v1/categories/{1}
+### /api/v1/categories/{id}
 * "id": 1,
 * "tournament_id": 1,
 * "name": "laudantium"
@@ -33,7 +33,7 @@
 * "player2_name": "William Lynch",
 * "category_id": 1
 
-### /api/v1/tournament-registrations/{1}
+### /api/v1/tournament-registrations/{id}
 * "id": 1,
 * "tournament_id": 1,
 * "player1_id": 3,
@@ -47,7 +47,7 @@
 * "category_id": 1,
 * "name": "iure"
 
-### /api/v1/groups/{1}
+### /api/v1/groups/{id}
 * "id": 1,
 * "category_id": 1,
 * "name": "iure"
@@ -57,7 +57,7 @@
 * "tournament_id": 1,
 * "court_name": "Court 5"
 
-### /api/v1/courts/{1}
+### /api/v1/courts/{id}
 * "id": 1,
 * "tournament_id": 1,
 * "court_name": "Court 5"
@@ -81,7 +81,7 @@
 * "status": "cancelled",
 * "scheduled_at": "2026-04-10T03:19:50.000000Z"  <- muuta kontrolleris carboniga loetavasse formaati
 
-### /api/v1/games/{1}
+### /api/v1/games/{id}
 * "id": 1,
 * "tournament_id": 1,
 * "team_a": 2,
@@ -106,7 +106,7 @@
 * "user_id": 4,
 * "role": "admin",
 
-### /api/tournament-managers/{1}
+### /api/tournament-managers/{id}
 * "id": 1,
 * "tournament_id": 1,
 * "user_id": 4,

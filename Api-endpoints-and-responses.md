@@ -7,9 +7,9 @@
 "description": "Consequatur impedit blanditiis unde ut."
 
 ### /api/v1/categories
-"id": 1,
-"tournament_id": 1,
-"name": "laudantium"
+* "id": 1,
+* "tournament_id": 1,
+* "name": "laudantium"
 
 ### /api/v1/tournament-registrations
 "id": 1,
@@ -50,12 +50,12 @@
 "scheduled_at": "2026-04-10T03:19:50.000000Z"  <- muuta kontrolleris carboniga loetavasse formaati
 
 ### /api/v1/tournament-managers
-"id": 1,
-"tournament_id": 1,
-"user_id": 4,
-"role": "admin",
+* "id": 1,
+* "tournament_id": 1,
+* "user_id": 4,
+* "role": "admin",
 
-### /api/tournament-managers/1
+### /api/tournament-managers/{1}
 * "id": 1,
 * "tournament_id": 1,
 * "user_id": 4,

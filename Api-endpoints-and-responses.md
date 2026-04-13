@@ -55,3 +55,8 @@
 "user_id": 4,
 "role": "admin",
 
+### /api/tournament-managers/1
+* "id": 1,
+* "tournament_id": 1,
+* "user_id": 4,
+* "role": "admin"

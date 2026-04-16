@@ -138,5 +138,11 @@ Table court {
 
 #### Database - Postgres
 
+rakenduste käiivtamine
+
+backend tööle - php artisan serve
+- php artisan migrate
+- php artisan db:seed
+
 
 

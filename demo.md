@@ -35,6 +35,6 @@ andmeid hoitakse postgresSQL andmebaasis
 websocketi kaudu toimub skoori uuendamine
 
 ### tiimiliikmete panus ja töökorraldus (kas teil olid kindlad rollid, tegite kambaga programmeerimist, roteerisite rolle, anarhia? vms)
-backend ja frontend arendus toimus erinevate tiimi liiklmete poolt,
+backend ja frontend arendus toimus erinevate tiimi liiklmete poolt, rollide vahetamist ei toimunud
 projekti haldus ja piletite määramine läbi jira taskide
 kolmapäeviti olid tiimi koosolekut online ja kord nädalas kohtumised offlines.
